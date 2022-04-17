@@ -70,7 +70,9 @@ Thus, the LBPH is used here. The advantage of this algorithm is that it is not a
 The LBPH algorithm is to compare the grey value of the pixels ![equation](https://latex.codecogs.com/svg.image?(x_{p},&space;y_{p})) on a circle of radius ![equation](https://latex.codecogs.com/svg.image?R) with that of the current pixel ![equation](https://latex.codecogs.com/svg.image?(x_{c},&space;y_{c})), and if the surrounding pixel has a greater grey value, the position of the pixel is marked as 1, otherwise it is 0. By arranging the value of each point, the current pixel is given a binary LBP value. The relationship between and is:
 
 
-<center><img src="https://latex.codecogs.com/svg.image?\left\{\begin{matrix}&space;x_{p}=x_{c}&plus;R\cos(\frac{2\pi&space;i}{P})\\&space;&&space;,i&space;\in&space;P\\&space;y_{p}=y_{c}-R\sin(\frac{2\pi&space;i}{P})\\\end{matrix}\right." title="https://latex.codecogs.com/svg.image?\left\{\begin{matrix} x_{p}=x_{c}+R\cos(\frac{2\pi i}{P})\\ & ,i \in P\\ y_{p}=y_{c}-R\sin(\frac{2\pi i}{P})\\\end{matrix}\right." /></center>
+<center>
+<img src="https://latex.codecogs.com/svg.image?\left\{\begin{matrix}&space;x_{p}=x_{c}&plus;R\cos(\frac{2\pi&space;i}{P})\\&space;&&space;,i&space;\in&space;P\\&space;y_{p}=y_{c}-R\sin(\frac{2\pi&space;i}{P})\\\end{matrix}\right." title="https://latex.codecogs.com/svg.image?\left\{\begin{matrix} x_{p}=x_{c}+R\cos(\frac{2\pi i}{P})\\ & ,i \in P\\ y_{p}=y_{c}-R\sin(\frac{2\pi i}{P})\\\end{matrix}\right." />
+</center>
 
 
 where ![equation](https://latex.codecogs.com/svg.image?P) is the number of sampling points. However, as the number of sampling points grows, the number of LBP patterns increases exponentially, to ![equation](https://latex.codecogs.com/svg.image?2^{P}) in total, which is not conducive to expressing graphic information. The LBP patterns, therefore, are integrated through a certain rule called Equivalent Model, reducing the dimensionality of LBP patterns, so that the information of the image can be best represented with a reduced amount of data. The content about means of reducing pattern is not represented here.
