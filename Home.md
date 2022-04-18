@@ -30,7 +30,7 @@ As we can see from Figure 3, when an event happens, the publisher would publish 
 
 # 2. Implementation
 
-In this project, we applied the Publish-Subscriber pattern. As you can see from the directory tree, we built a class named “dispatchEventService.h” which acts as the event bus as mentioned in the previous section. 
+In this project, we applied the Publish-Subscribe pattern. As you can see from the directory tree, we built a class named “dispatchEventService.h” which acts as the event bus as mentioned in the previous section. 
 
 <img align="center" width= "800px" src="https://user-images.githubusercontent.com/85005419/163728935-520652c0-c3de-4557-99e0-ed53fb33312e.jpg" />
 
