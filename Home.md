@@ -10,6 +10,17 @@ FSS v2.0 (in the master branch)
 * Individually control of the firmware
 * provide automatic mode and manual mode
 
+# 1. System Flow Chart.
+
+## 1.1 Automatic Mode
+
+<img width="1677" alt="automatic_mode" src="https://user-images.githubusercontent.com/85005419/180668757-88ac6729-a8d2-465b-8938-959848a41ce9.png">
+
+## 1.2 Manual Mode
+
+<img width="2029" alt="manual_mode" src="https://user-images.githubusercontent.com/85005419/180668765-21e57327-e672-4c29-b8b5-027a21a7866f.png">
+
+
 # 2. GUI Design
 For better experience of using this system, a graphic operation interface is provided. So that, users can control the firmware individually by clicking some buttons when it's in the manual mode, which offers more interactions between users and the system. There are mainly four parts of operations provided: face entering/training, led control, motor control, led strip control. In addition, users are free to turn on the automatic mode and also stop it, which is more interactive compared with the version 1.0 in which the system is in automatic mode by default after the system is started. A picture of the interface is shown below:
 
@@ -21,7 +32,7 @@ In the first part, there are three operations provided, input a name, take pictu
 
 <img width="261" alt="image_control" src="https://user-images.githubusercontent.com/85005419/180087934-a52af8c0-6fb0-4966-95b3-2f2bc8340036.png">
 
-One thing should be noted when operating this interface: a name has to be input before clicking the take pictures button. Because a folder with its name offered by users will be created to store the pictures. After that, valid training will be available. Here is a picture showing the path of the folder saved at:
+One thing should be noted when operating this interface: a name has to be input before clicking the take pictures button. Because a folder with its name offered by users will be created to store the pictures. After that, users should be able to do training with the new pictures. Here is a picture showing the path of the folder saved at:
 
 <img width="584" alt="folder" src="https://user-images.githubusercontent.com/85005419/180170938-e44331a3-741a-49af-8125-b13432c80f22.png">
 
