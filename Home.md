@@ -10,6 +10,8 @@ FSS v2.0 (in the master branch)
 * Individually control of the firmware
 * provide automatic mode and manual mode
 
+Update record: https://github.com/Raspi-Project-16/fun_security_sys/network
+
 # 1. System Flow Chart.
 
 ## 1.1 Automatic Mode
