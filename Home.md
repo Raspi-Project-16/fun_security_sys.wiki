@@ -49,16 +49,17 @@ In this interface, users can rotate the motor by choosing a degree of rotation m
 <img width="733" alt="motor_control" src="https://user-images.githubusercontent.com/85005419/180178246-6533b2ee-a4ee-474b-b7c9-483802680a2d.png">
 
 In this project, we use a type "SG90" servo motor. The position of this motor is controlled by the PWM signal. According to data sheet of this servo motor. One standard PWM period is 20ms(50Hz), and its signal amplitude is 4.8v~6v. The functions of three ports of the servo are:
-                                           PWM —— Orange port
-                                           Vcc —— Red port (+)
-                                           Ground —— Brown port (-)
+
+PWM —— Orange port
+Vcc —— Red port (+)
+Ground —— Brown port (-)
 
 Relationship beween position and PWM duty cycle:
-                                           0.5ms (2.5%) —— 0 degree
-                                           1.0ms (5.0%) —— 45 degrees
-                                           1.5ms (7.5%) —— 90 degrees
-                                           2.0ms (10.0%) —— 135 degrees
-                                           2.5ms (12.5%) —— 180 degrees
+0.5ms (2.5%) —— 0 degree
+1.0ms (5.0%) —— 45 degrees
+1.5ms (7.5%) —— 90 degrees
+2.0ms (10.0%) —— 135 degrees
+2.5ms (12.5%) —— 180 degrees
 
 ## 2.4 LED strip Control
 Users can also choose the color of the LED strip, there are multiple choices provided. This allows users to select a color they would like to see in the manual mode, and in the automatic mode when no faces are detected. Noted that the LED strip will turn to green when a person is recognized and red when the person is not recognized by the system. The interface is shown as follows:
