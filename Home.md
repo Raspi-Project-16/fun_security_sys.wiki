@@ -51,14 +51,21 @@ In this interface, users can rotate the motor by choosing a degree of rotation m
 In this project, we use a type "SG90" servo motor. The position of this motor is controlled by the PWM signal. According to data sheet of this servo motor. One standard PWM period is 20ms(50Hz), and its signal amplitude is 4.8v~6v. The functions of three ports of the servo are:
 
 PWM —— Orange port
+
 Vcc —— Red port (+)
+
 Ground —— Brown port (-)
 
 Relationship beween position and PWM duty cycle:
+
 0.5ms (2.5%) —— 0 degree
+
 1.0ms (5.0%) —— 45 degrees
+
 1.5ms (7.5%) —— 90 degrees
+
 2.0ms (10.0%) —— 135 degrees
+
 2.5ms (12.5%) —— 180 degrees
 
 ## 2.4 LED strip Control
