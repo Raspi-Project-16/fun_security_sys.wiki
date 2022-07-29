@@ -48,7 +48,11 @@ In this interface, users can rotate the motor by choosing a degree of rotation m
 
 <img width="733" alt="motor_control" src="https://user-images.githubusercontent.com/85005419/180178246-6533b2ee-a4ee-474b-b7c9-483802680a2d.png">
 
-In this project, we use a type "SG90" servo motor. The position of this motor is controlled by the PWM signal. According to data sheet of this servo motor. One standard PWM period is 20ms(50Hz), and its signal amplitude is 4.8v~6v. The functions of three ports of the servo are:
+In this project, we use a type "SG90" servo motor. The position of this motor is controlled by the PWM signal. According to data sheet of this servo motor. One standard PWM period is 20ms(50Hz), and its signal amplitude is 4.8v~6v. 
+
+![image](https://user-images.githubusercontent.com/98353758/181765205-ceaa3d8d-44da-4ad4-bbd1-0640dced9f56.png)
+
+The functions of three ports of the servo are:
 
 PWM —— Orange port
 
