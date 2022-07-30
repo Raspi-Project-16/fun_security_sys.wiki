@@ -122,7 +122,7 @@ With the method mentioned above, each pixel is given an LBP value based on surro
 
 To train the model, the folders are named after the registrants’ names and the photos corresponding to the registrants are put under the folders. During training, the folder name is used as the label and the vector obtained from the training is stored in .xml extension files, which is the model for face recognition. When validation, the confidence level returned by the function is compared to a set threshold to determine if it is a known individual.
 
-#5 Reference
+# 5 Reference
 
 * Event-driven methodology: https://berndporr.github.io/realtime_cpp_coding/
 * GUI development: https://www.qt.io
