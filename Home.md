@@ -127,3 +127,5 @@ To train the model, the folders are named after the registrants’ names and the
 * Event-driven methodology: https://berndporr.github.io/realtime_cpp_coding/
 * GUI development: https://www.qt.io
 * WS2811 led strip: https://github.com/jgarff/rpi_ws281x
+* OpenCV official docs: https://docs.opencv.org/3.4/da/d60/tutorial_face_main.html
+                        https://docs.opencv.org/3.4/db/d28/tutorial_cascade_classifier.html
