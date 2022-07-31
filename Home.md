@@ -126,3 +126,4 @@ To train the model, the folders are named after the registrants’ names and the
 
 * Event-driven methodology: https://berndporr.github.io/realtime_cpp_coding/
 * GUI development: https://www.qt.io
+* WS2811 led strip: https://github.com/jgarff/rpi_ws281x
